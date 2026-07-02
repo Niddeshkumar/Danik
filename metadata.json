@@ -1,0 +1,6 @@
+{
+  "name": "Danik App",
+  "description": "AI-Powered E-commerce Analytics Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
